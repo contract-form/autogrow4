@@ -3,12 +3,8 @@
 #SBATCH --output=/bgfs/jdurrant/jspiegel/docked_source/exhautive_dock_MW_100.txt
 #SBATCH --nodes=1
 #SBATCH --ntasks-per-node=12
-#SBATCH --time=10:59:00                                                            
-#SBATCH --cluster=invest                                                        
-#SBATCH --partition=jdurrant                                                                   
+#SBATCH --time=20:59:00
 
-#SBATCH --mail-type BEGIN,END,FAIL,ARRAY_TASKS  
-#SBATCH --mail-user jako134j@gmail.com       
 ## Define the environment
 #py2.7 settings 
 module purge
@@ -21,6 +17,8 @@ module load gcc/8.2.0
 # module load mgltools
 # module load gcc/8.2.0
 # module load python/anaconda3.7-2018.12_westpa
+source activate py37
+#
 
 highest_folder="/bgfs/jdurrant/jspiegel/docked_source/"
 # mkdir $highest_folder
@@ -28,7 +26,7 @@ highest_folder="/bgfs/jdurrant/jspiegel/docked_source/"
 average_time=0
 for i in 1
 do
-    outfolder_four=$highest_folder"Run_$i/"
+    outfolder_four=$highest_folder"MW_100/"
     mkdir $outfolder_four
     
     echo "START Autogrow 4.0 Run number $i  STABILITY RUN USING with Rank_QVINA2_3"
