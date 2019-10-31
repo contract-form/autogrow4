@@ -23,9 +23,6 @@ module load gcc/8.2.0
 # module load python/anaconda3.7-2018.12_westpa
 source activate py37
 
-highest_folder="/bgfs/jdurrant/jspiegel/PARPi_leadopt/"
-mkdir $highest_folder
-
 # run precache
 ~/miniconda3/envs/py37/bin/python /bgfs/jdurrant/jspiegel/autogrow4/RunAutogrow.py -c
 
