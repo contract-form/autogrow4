@@ -20,6 +20,8 @@ module load python/anaconda2.7-2018.12_westpa
 # module load gcc/8.2.0
 # module load python/anaconda3.7-2018.12_westpa
 
+date
+
 highest_folder="/bgfs/jdurrant/jspiegel/Benchmarks/Run_0/"
 mkdir $highest_folder
 
@@ -169,7 +171,6 @@ then
             --debug_mode \
             --reduce_files_sizes False \
             --use_docked_source_compounds False \
-            --gypsum_timeout_limit 60 \
             >  $outfolder_four"test_output.txt" 2>  $outfolder_four"test_error.txt"
 
         end_time="$(date +%s%N | cut -b1-13)"
@@ -247,7 +248,6 @@ then
             --debug_mode \
             --reduce_files_sizes False \
             --use_docked_source_compounds False \
-            --gypsum_timeout_limit 60 \
             >  $outfolder_four"test_output.txt" 2>  $outfolder_four"test_error.txt"
 
         end_time="$(date +%s%N | cut -b1-13)"
@@ -328,7 +328,6 @@ then
             --debug_mode \
             --reduce_files_sizes False \
             --use_docked_source_compounds False \
-            --gypsum_timeout_limit 60 \
             >  $outfolder_four"test_output.txt" 2>  $outfolder_four"test_error.txt"
 
         end_time="$(date +%s%N | cut -b1-13)"
@@ -411,7 +410,6 @@ then
             --debug_mode \
             --reduce_files_sizes False \
             --use_docked_source_compounds False \
-            --gypsum_timeout_limit 60 \
             >  $outfolder_four"test_output.txt" 2>  $outfolder_four"test_error.txt"
 
         end_time="$(date +%s%N | cut -b1-13)"
@@ -489,7 +487,6 @@ then
             --debug_mode \
             --reduce_files_sizes False \
             --use_docked_source_compounds False \
-            --gypsum_timeout_limit 60 \
             >  $outfolder_four"test_output.txt" 2>  $outfolder_four"test_error.txt"
 
         end_time="$(date +%s%N | cut -b1-13)"
@@ -570,7 +567,6 @@ then
             --debug_mode \
             --reduce_files_sizes False \
             --use_docked_source_compounds False \
-            --gypsum_timeout_limit 60 \
             >  $outfolder_four"test_output.txt" 2>  $outfolder_four"test_error.txt"
 
         end_time="$(date +%s%N | cut -b1-13)"
